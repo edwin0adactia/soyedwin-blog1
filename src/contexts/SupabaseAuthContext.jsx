@@ -1,0 +1,1 @@
+// Supabase Auth Context has been removed as per requested.
